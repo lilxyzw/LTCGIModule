@@ -1,0 +1,11 @@
+{
+  "name": "jp.lilxyzw.ltcgimodule",
+  "version": "1.0.0",
+  "displayName": "LTCGIModule",
+  "description": "",
+  "hideInEditor": false,
+  "repo" : "https://lilxyzw.github.io/vpm-repos-shadercore-modules/vpm.json",
+  "vpmDependencies": {
+    "at.pimaker.ltcgi": "^1.7.1"
+  }
+}

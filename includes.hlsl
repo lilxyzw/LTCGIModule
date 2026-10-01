@@ -1,3 +1,4 @@
+#ifdef UNITY_PASS_FORWARDBASE
 #include "Packages/at.pimaker.ltcgi/Shaders/LTCGI_structs.cginc"
 
 struct jp_lilxyzw_ltcgimodule_struct {
@@ -18,3 +19,4 @@ void jp_lilxyzw_ltcgimodule_specular(inout jp_lilxyzw_ltcgimodule_struct acc, in
 #define LTCGI_V2_SPECULAR_CALLBACK jp_lilxyzw_ltcgimodule_specular
 
 #include "Packages/at.pimaker.ltcgi/Shaders/LTCGI.cginc"
+#endif
